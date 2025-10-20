@@ -1,4 +1,5 @@
 import './Header.css'
+import { Link } from 'react-router-dom'
 
 function Header () {
     return(
@@ -6,9 +7,9 @@ function Header () {
         <nav className="headerContainer">
             <h2 className="headerTitle">URBAN THREADS</h2>
             <nav className="headerNavLinks">
-                <a className="headerToplinks" href="/Index.html">Inicio</a>
-                <a className="headerToplinks" href="/SRC/VIEWS/productos.html">Productos</a>
-                <a className="headerToplinks" href="/SRC/VIEWS/contacto.html">Contacto</a>
+                <Link className="headerToplinks" to="/">Inicio</Link>
+                <Link className="headerToplinks" to="/products">Productos</Link>
+                <Link className="headerToplinks" href="">Contacto</Link>
             </nav>
         </nav>
     </header>

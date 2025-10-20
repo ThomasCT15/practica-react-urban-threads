@@ -1,13 +1,12 @@
 import './App.css'
-import Home from './pages/Home'
+import { createBrowserRouter, RouterProvider } from 'react-router-dom'
+import { AppRouter } from './routes/AppRouter'
 
 
 function App() {
 
   return (
-    <div>
-      <Home />
-    </div>
+    <RouterProvider router={createBrowserRouter(AppRouter)} />
   )
 }
 
