@@ -2,42 +2,46 @@
     position: absolute;
     left: 52%;
     top: 40%;
-    height: 110vh;
+    height: 120vh;
     width: 28%;
     padding: 25px;
     display: inline-block;
     background-color: white;
     box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
-    h3 {
-        font-size: 22px;
-        margin-bottom: 25px;
-    }
-    p {
-        background-color: #ffebdd;
-        color: #ff9100;
-        padding: 15px;
-        border-left: 3px solid #ff9100;
-    }
+
+}
+
+.formContainer h3 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.formContainer p {
+    background-color: #ffebdd;
+    color: #ff9100;
+    padding: 15px;
+    border-left: 3px solid #ff9100;
 }
 
 .formulario {
     display: flex;
     flex-direction: column;
     margin-top: 20px;
-    textarea {
-        height: 100px;
-        margin-bottom: 15px;
-    }
+}
+
+.formulario textarea {
+    height: 100px;
+    margin-bottom: 15px;
 }
 
 .sendMessage {
     width: 100%;
-        padding: 20px;
-        background-color: rgb(0, 6, 19);
-        color: white;
-        font-size: 20px;
-        font-weight: 600;
-        border: none;
+    padding: 20px;
+    background-color: rgb(0, 6, 19);
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border: none;
 }
 
 .sendMessage:hover {
@@ -66,12 +70,14 @@ input, textarea, .opciones {
     position: relative;
     height: 55px;
     width: 50%;
-    .labelApe {
-        margin-left: 70px;
-    }
+}
+
+.nombreApellidos .labelApe {
+    margin-left: 80px;
 }
 
 .inputNA {
-    height: 35px;
-    width: 48%;
+    height: 50px;
+    width: 43%;
+    margin-right: 23px;
 }
