@@ -3,8 +3,7 @@ import { Link } from 'react-router-dom'
 
 function Footer (){
     return(
-        <footer>
-        <nav className="footerNav">
+        <footer className='footer'>
             <div className="footerContainer">
                 <div className="footerInfo">
                     <h3>URBAN THREADS</h3>
@@ -44,7 +43,6 @@ function Footer (){
                     </ul>
                 </div>
             </div>
-        </nav>
         <div className="lineaDerechos">
             <hr className="linea" />
             <p className="derechos">&copy; 2024 Urban Threads. Todos los derechos reservados.</p>

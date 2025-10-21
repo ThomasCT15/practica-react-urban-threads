@@ -9,7 +9,7 @@ function Header () {
             <nav className="headerNavLinks">
                 <Link className="headerToplinks" to="/">Inicio</Link>
                 <Link className="headerToplinks" to="/products">Productos</Link>
-                <Link className="headerToplinks" href="">Contacto</Link>
+                <Link className="headerToplinks" to="/contact">Contacto</Link>
             </nav>
         </nav>
     </header>
