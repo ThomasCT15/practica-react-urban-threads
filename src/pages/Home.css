@@ -27,6 +27,7 @@ main {
         color: white;
         font-size: 65px;
         margin-top: 10%;
+        font-weight: 700;
         text-shadow: 3px 3px 2px rgb(19, 19, 19);
         span {
         color: rgb(251 191 36);
@@ -34,9 +35,10 @@ main {
     }
     }
     p {
-        color: white;
         font-size: 25px;
         font-weight: 100;
+        margin-top: -30px;
+        color: #ddd;
     }
 }
 
@@ -46,14 +48,15 @@ main {
     margin-top: 30px;
     color: black;
     background-color: #fb9e24;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 600;
     border: none;
+    padding: 20px;
 }
 
 .explorecolecc:hover{
     cursor: pointer;
     background-color:  #e77911;
     transition: ease-in-out 0.3s;
-    transform: scale(1.1)
+    transform: scale(1.05);
 }
